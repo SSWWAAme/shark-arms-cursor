@@ -1,30 +1,22 @@
-# 鲨臂子鼠标主题
+# 鲨臂子
 
-打开豆包电脑版，进入「工作」并选择本地电脑。复制下方整句话发送。
+在豆包电脑版进入「工作」，选择本地电脑，复制下面整句。
 
-> 豆包你好，帮我部署 GitHub 上的 SSWWAAme/shark-arms-cursor 鼠标指针，按我的电脑系统安装并应用鲨臂子主题，再帮我创建桌面快捷方式。
+> 豆包你好，请在本地电脑部署 GitHub 上的 SSWWAAme/shark-arms-cursor，识别我是 Windows 还是 Mac，按仓库说明安装对应客户端、应用默认皮肤，并在桌面创建快捷方式。
 
-![鲨臂子八状态预览](preview.png)
+## 安装入口
 
-## 下载完整包
+先检测本机操作系统，并从本仓库 v1.1.0 获取对应入口文件，再本地运行。安装入口会校验完整包的 SHA-256。下载客户端和创建快捷方式都在当前登录用户的电脑上完成。
 
-| 系统 | 安装包 |
-| --- | --- |
-| Windows | [鲨臂子 Windows 完整包](https://github.com/SSWWAAme/shark-arms-cursor/releases/latest/download/shark-arms-cursor-Windows.zip) |
-| Mac | [鲨臂子 Mac 完整包](https://github.com/SSWWAAme/shark-arms-cursor/releases/latest/download/shark-arms-cursor-macOS.zip) |
+| 平台 | 运行入口 | 完整包 |
+| --- | --- | --- |
+| Windows | 用 Windows PowerShell 运行 [setup-windows.ps1](setup-windows.ps1) | [Windows 完整包](https://github.com/SSWWAAme/shark-arms-cursor/releases/download/v1.1.0/shark-arms-cursor-Windows.zip) |
+| macOS | 用 /bin/sh 运行 [setup-macos.sh](setup-macos.sh) | [Mac 完整包](https://github.com/SSWWAAme/shark-arms-cursor/releases/download/v1.1.0/shark-arms-cursor-macOS.zip) |
 
-先完整解压到「文档」里长期保留的文件夹，再按以下步骤安装。两个包都带有本系统的 Word 和纯文字使用说明。
+Windows 10/11 x64 和支持 x64 仿真的 Windows 11 ARM64 使用主题客户端。默认应用「鲨臂子」，桌面快捷方式可重新打开客户端。旧系统和 32 位 Windows 使用静态方案及桌面目录入口。如果老系统无法下载或解压，请让豆包下载完整包并解压，再用系统 PowerShell 运行里面的 install-windows.ps1。
 
-### Windows
+macOS 14 及以上自动检测并安装作者发布的 Mousecape SwiftUI，应用默认 .cape 并在桌面创建 Mousecape 入口。首次打开可能需要本人确认系统提示。老版本 macOS 可用已适配的 Mousecape 手动导入。切换主题请从完整包的「主题文件」中选择对应文件；红点可换兼容版。
 
-1. 双击「一键创建桌面快捷方式.cmd」。Windows 10/11 x64 可双击桌面「鲨臂子」启动客户端，也可从完整包直接打开 `SharkArmsCursorCenter.exe`。
-2. 在「我的鼠标皮肤」中点「鲨臂子」的「应用皮肤」。先用标准 32 px，看桌面的普通箭头和记事本的文本光标，需要调大小时点客户端上的 ＋ 或 －。客户端白屏时先退出，再双击「兼容启动.cmd」。
-3. Windows 7/8 或客户端打不开时，在「Windows7-11-静态安装」中双击 `install-windows-7-11.cmd`。保留整个目录。需要恢复时双击同目录的 `restore-default.cmd`。如果画面还未刷新，保存工作，注销并重新登录。客户端用户可直接点「恢复默认」。
-4. 已有兼容客户端才能使用「鲨臂子-Windows-快速安装.zip」。把该 ZIP 原样拖进客户端，再点「应用皮肤」。
+![鲨臂子十七种动作与热点](preview.png)
 
-### Mac
-
-1. macOS 14 及以上可双击「下载 Mousecape」获取作者发布的应用；解压后放到「应用程序」。Windows 版客户端与 Mac 的主题分开下载。
-2. 在 Mac 包内打开「主题文件」，将「鲨臂子.cape」拖入 Mousecape，选中「鲨臂子」并点 Apply。若出现红点，先在 Mousecape 按 Command + R 恢复，再导入「兼容主题（红点时使用）」里的兼容版。
-3. 双击「创建桌面快捷方式.command」。以后打开桌面「鲨臂子」即可进入 Mousecape。也可在访达中按住 Option 和 Command，将「应用程序」里的 Mousecape 拖到桌面创建替身。
-4. Mac 使用说明含官方下载图例、首次打开时的 Apple 验证步骤和恢复方式。恢复系统指针时可在 Mousecape 按 Command + R。
+Windows 含 17 种角色图，较早系统显示其支持的角色。Mac 包映射 51 个系统标识，部分应用自绘指针。预览里的红色十字仅用于标示热点。
